@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team Contribution</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Team Contribution</h1>
+    <button id="load-contributor" type="button">Show Contributor</button>
+    <p id="contributor-student-id" role="status" aria-live="polite"></p>
+    <p><a href="index.html">Back to Task Manager</a></p>
+  </main>
+  <script type="module">
+    const button = document.getElementById('load-contributor');
+    const output = document.getElementById('contributor-student-id');
+
+    button.addEventListener('click', async () => {
+      button.disabled = true;
+      output.textContent = 'Loading contributor…';
+      try {
+        const response = await fetch('./contribution.json');
+        if (!response.ok) throw new Error('Could not load contributor');
+        const data = await response.json();
+        if (typeof data.contributorStudentId !== 'string') {
+          throw new Error('Invalid contributor data');
+        }
+        output.textContent = data.contributorStudentId;
+      } catch {
+        output.textContent = 'Could not load contributor. Please try again.';
+      } finally {
+        button.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
