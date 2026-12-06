@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: #f2f5f2; color: #172d28; font: 1rem/1.5 system-ui, sans-serif; }
+main { width: min(45rem, 100% - 2rem); margin: 2rem auto; }
+h1, h2 { margin: 0 0 .75rem; }
+section { padding: 1.25rem; border: 1px solid #d6e0da; border-radius: .75rem; background: white; }
+label { display: block; margin-top: .75rem; font-weight: 600; }
+input, textarea, button { font: inherit; border: 1px solid #70877d; border-radius: .5rem; padding: .5rem .7rem; }
+input, textarea { width: 100%; }
+button { color: white; background: #125746; cursor: pointer; }
+button.secondary { color: #125746; background: white; }
+button:disabled { opacity: .55; cursor: default; }
+a { color: #125746; }
+footer, .actions, .task-item { margin-top: 1rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.task-item { border-top: 1px solid #d6e0da; padding-top: 1rem; overflow-wrap: anywhere; }
+.task-title { margin: 0; }
+.task-description { white-space: pre-wrap; }
+#status-message[data-error="true"] { color: #a32121; }
