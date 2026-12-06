@@ -15,4 +15,4 @@ The public demo supports reading, creating, updating, and deleting tasks. Use sa
 ## Team contributions
 
 - [Merged outgoing contribution PR](https://github.com/valeriia73438/vistula-task-manager/pull/1).
-- Incoming contribution PR — pending from the partner.
+- [Merged incoming contribution PR by Valeriia, student 73438](https://github.com/73952id/vistula-task-manager/pull/1).
